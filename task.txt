@@ -1,0 +1,36 @@
+Assignment. Creating an Android mobile app based on your own topic
+Create a mobile app based on your own idea/topic. App could be displaying data
+retrieved from API service, or it could perform some calculation other software logic.
+It is fine to use examples available on internet or use AI to assist you with the coding.
+But do NOT copy or generate all the code, since you need to create your own app and
+learn Android coding in the process of making it. As mentioned later, you need to create
+a video out of your application, where you need to be able to showcase, how app works
+and explain also the code.
+By returning this assignment (and at least 5 weekly assignments) your grade could be
+4 or 5.
+App for grade 4 should have all features listed:
+- App is developed using Kotlin and Jetpack Compose, no XML, Java or other
+technologies are allowed.
+- Code and file uses proper naming.
+- App contains some software logic. It could be, for example, performing some
+calculation or retrieving (simple) data from API.
+- UI needs to suitable for mobile app. Modify theme (e.g., colors) so your app does
+not use default values.
+- All the strings should be saved under resource file.
+- Implement navigation and a simple screen (e.g., info screen). App must have at
+least two screens (main and info).
+App for grade 5 should have all features listed for grade 4 and following:
+- App must use API service and display data retrieved from the service.
+- App must implement MVVM architecture.
+- Code is divided into separate files and packages.
+- Possible errors are handled (e.g., if API does not return anything or there is an
+error, a message is displayed).
+- When data is loaded on the background, a message (or spinner) is displayed to
+the user on UI.
+Return your app by announcing address to the public GIT repository on Moodle. Create
+also a video that showcases the app (explain, what it does and how it works) and the
+code. Explain how code is structured, what are the main parts/files on your code and
+how the work together. Length of video is approx 5 minutes.
+Upload text file containing link to Github repository and link to video to the assignment
+box. In case API keys or other information is required inform that as well. Do not use
+any services that needs payment or registration from the teacher (e.g., Spotify).
